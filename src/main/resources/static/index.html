@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7e1d35">
+  <meta name="description" content="A passenger-friendly KSRTC service portal concept for bus travel across Karnataka.">
+  <title>KSRTC | Travel Karnataka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="notice">
+    <span class="notice-dot" aria-hidden="true"></span>
+    <span>Website concept · For official bookings and live information, visit the KSRTC official channels.</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="KSRTC home">
+      <span class="brand-mark" aria-hidden="true">K</span>
+      <span class="brand-copy"><strong>ಕರ್ನಾಟಕ ಸಾರಿಗೆ</strong><small>KARNATAKA STATE ROAD TRANSPORT</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#services">Our services</a>
+      <a href="#journey">Plan your journey</a>
+      <a href="#help">Help &amp; support</a>
+    </nav>
+    <a class="header-button" href="#journey">Plan a trip <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> YOUR JOURNEY, OUR COMMITMENT</p>
+        <h1>Find your way<br>across <em>Karnataka.</em></h1>
+        <p class="hero-description">From familiar streets to new horizons, make every journey a little easier with KSRTC.</p>
+        <a class="hero-link" href="#journey">Plan your journey <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-caption"><span class="caption-line"></span> CONNECTING COMMUNITIES, ONE JOURNEY AT A TIME</div>
+      <div class="hero-index" aria-hidden="true">01 <span>/</span> 03</div>
+    </section>
+
+    <section class="journey-wrap" id="journey" aria-labelledby="journey-title">
+      <div class="journey-card">
+        <div class="journey-heading">
+          <div>
+            <p class="section-kicker">READY WHEN YOU ARE</p>
+            <h2 id="journey-title">Where would you like to go?</h2>
+          </div>
+          <span class="trip-icon" aria-hidden="true">↗</span>
+        </div>
+        <form id="journey-form" class="journey-form">
+          <label class="field">
+            <span>From</span>
+            <span class="input-wrap"><span class="field-dot origin" aria-hidden="true"></span>
+              <input name="from" list="cities" placeholder="Choose a city" required autocomplete="off">
+            </span>
+          </label>
+          <button class="swap-button" type="button" aria-label="Swap departure and destination">⇄</button>
+          <label class="field">
+            <span>To</span>
+            <span class="input-wrap"><span class="field-dot destination" aria-hidden="true"></span>
+              <input name="to" list="cities" placeholder="Choose a city" required autocomplete="off">
+            </span>
+          </label>
+          <datalist id="cities">
+            <option value="Bengaluru"></option><option value="Mysuru"></option>
+            <option value="Mangaluru"></option><option value="Hubballi"></option>
+            <option value="Shivamogga"></option><option value="Belagavi"></option>
+            <option value="Ballari"></option><option value="Hassan"></option>
+          </datalist>
+          <label class="field date-field">
+            <span>Travel date</span>
+            <span class="input-wrap"><span class="calendar-icon" aria-hidden="true">▦</span>
+              <input name="date" type="date" required>
+            </span>
+          </label>
+          <button class="search-button" type="submit"><span>Explore route</span><span aria-hidden="true">→</span></button>
+        </form>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        <p class="demo-note">This concept does not connect to live schedules or ticketing.</p>
+      </div>
+    </section>
+
+    <section class="services section-shell" id="services">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">TRAVEL MADE SIMPLE</p>
+          <h2>Here for every part<br>of your journey.</h2>
+        </div>
+        <p class="section-intro">Useful travel services, thoughtfully brought together to help you get where you need to be.</p>
+      </div>
+      <div class="service-grid">
+        <a class="service-card" href="#journey">
+          <span class="service-icon ticket-icon" aria-hidden="true">▤</span>
+          <span class="service-arrow" aria-hidden="true">↗</span>
+          <h3>Book a ticket</h3>
+          <p>Find a route and plan your next ride with ease.</p>
+          <span class="card-link">Explore routes <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="service-card" href="#help">
+          <span class="service-icon track-icon" aria-hidden="true">⌖</span>
+          <span class="service-arrow" aria-hidden="true">↗</span>
+          <h3>Track your bus</h3>
+          <p>Stay informed and feel more prepared on travel day.</p>
+          <span class="card-link">Tracking info <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="service-card" href="#help">
+          <span class="service-icon support-icon" aria-hidden="true">♡</span>
+          <span class="service-arrow" aria-hidden="true">↗</span>
+          <h3>Passenger support</h3>
+          <p>Get guidance for a comfortable, confident journey.</p>
+          <span class="card-link">Get assistance <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="journey-banner" aria-label="KSRTC journey information">
+      <div class="banner-text">
+        <p class="section-kicker">THE ROAD IS YOURS</p>
+        <h2>Good journeys begin<br>with good company.</h2>
+        <p>Wherever Karnataka takes you, travel with care.</p>
+      </div>
+      <div class="banner-stamp" aria-hidden="true"><span>ಕ.ರಾ.ರ.ಸಾ.ನಿ</span><strong>KSRTC</strong><small>SAFE · RELIABLE · CONNECTED</small></div>
+    </section>
+
+    <section class="support-strip" id="help">
+      <div class="support-symbol" aria-hidden="true">i</div>
+      <div><p class="section-kicker">NEED A HAND?</p><h2>We're here to help you travel better.</h2></div>
+      <a href="https://ksrtc.in/" target="_blank" rel="noreferrer">Visit official KSRTC <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home">
+      <span class="brand-mark" aria-hidden="true">K</span>
+      <span class="brand-copy"><strong>ಕರ್ನಾಟಕ ಸಾರಿಗೆ</strong><small>KARNATAKA STATE ROAD TRANSPORT</small></span>
+    </a>
+    <p>A passenger service website concept. Not an official KSRTC booking service.</p>
+    <span class="copyright">© 2026 KSRTC concept</span>
+  </footer>
+</body>
+</html>
