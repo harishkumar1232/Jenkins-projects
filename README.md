@@ -1,6 +1,6 @@
 # KSRTC Service Portal
 
-A responsive KSRTC passenger-service website concept built with Java 17, Spring Boot, and Maven. It includes a static landing page with route-planning inputs and passenger-service links. The route form is a front-end demonstration and does not provide live schedules, ticketing, or bus tracking.
+A responsive KSRTC passenger-service website concept built with Java 17, Spring Boot, and Maven. It includes a static landing page with route-planning inputs and passenger-service links. The route form is a front-end demonstration and does not provide live schedules, ticketing, or bus tracking. i am happy
 
 ## Run locally
 
